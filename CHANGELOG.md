@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.2.0](https://github.com/CruGlobal/secrets-lambda-extension/compare/v1.1.0...v1.2.0) (2026-12-17)
+
+
+### Features
+
+* add an exec mode that runs a command with the parameters in its environment, with no shell ([167bbae](https://github.com/CruGlobal/secrets-lambda-extension/commit/167bbaee28fef96d5f6e225ba08ec9dba945c54f))
+
+
+### Bug Fixes
+
+* **deps:** build with Go 1.27.5 to clear stdlib CVEs ([#29](https://github.com/CruGlobal/secrets-lambda-extension/issues/29)) ([a51c7a7](https://github.com/CruGlobal/secrets-lambda-extension/commit/a51c7a730e9c5a9cd1cb3d1cdbc72d2a4ab0fb3d))
+* fail when the exports file can't be fully written ([167bbae](https://github.com/CruGlobal/secrets-lambda-extension/commit/167bbaee28fef96d5f6e225ba08ec9dba945c54f))
+* stop the wrapper when it can't read the exports file ([167bbae](https://github.com/CruGlobal/secrets-lambda-extension/commit/167bbaee28fef96d5f6e225ba08ec9dba945c54f))
+
 ## [1.1.0](https://github.com/CruGlobal/secrets-lambda-extension/compare/v1.0.3...v1.1.0) (2026-11-09)
 
 
